@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "slug": "deploy-flask-on-vercel",
+    "title": "Deploying a Flask Site to Vercel",
+    "date": "2026-12-19",
+    "tags": ["Python", "Flask", "Vercel"],
+    "summary": "How to structure api/index.py, public/, and vercel.json for serverless Python.",
+    "content": [
+      "在 Vercel 上部署 Python 網站時，最關鍵的是理解靜態檔案與 Serverless Function 的分工。",
+      "透過將 HTML、CSS、JavaScript 放在 public/ 目錄，並把 Flask 應用程式放在 api/index.py，我們可以讓 Vercel CDN 直接提供靜態資源，同時把 /api/* 的請求轉發給 Python 處理。",
+      "此外，讀取本地 JSON 或 Markdown 檔案時，務必使用 Path(__file__).resolve().parent.parent 取得專案根目錄，避免在 Serverless 環境中因工作目錄不同而找不到檔案。"
+    ]
+  },
+  {
+    "id": 2,
+    "slug": "headless-portfolio-architecture",
+    "title": "Building a Lightweight Portfolio",
+    "date": "2026-12-19",
+    "tags": ["Architecture", "JSON", "Frontend"],
+    "summary": "Separating JSON content APIs from static frontend presentation.",
+    "content": [
+      "個人作品集與技術筆記不需要一開始就引入複雜的資料庫。將專案與文章以 JSON 檔案存放在 data/ 目錄，能讓所有內容都享有 Git 版本控制的好處。",
+      "前端透過標準的 fetch API 向後端取得資料並動態渲染，未來若想換成資料庫（例如 Supabase 或 PostgreSQL）或加上後台管理，只需修改 api/index.py 的資料讀取層即可，前端完全不用重寫。"
+    ]
+  }
+]

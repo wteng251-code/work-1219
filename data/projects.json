@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "title": "Personal Portfolio API",
+    "summary": "Headless Flask JSON API deployed on Vercel Serverless Functions.",
+    "tags": ["Python", "Flask", "Vercel"],
+    "url": "https://github.com/example/portfolio-api"
+  },
+  {
+    "id": 2,
+    "title": "Static + Serverless Blog",
+    "summary": "Minimalist portfolio and blog powered by JSON data and static assets.",
+    "tags": ["Python", "HTML/CSS", "JSON"],
+    "url": "https://github.com/example/blog-engine"
+  }
+]
